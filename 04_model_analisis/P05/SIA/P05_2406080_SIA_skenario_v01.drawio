@@ -1,0 +1,1630 @@
+<mxfile host="65bd71144e">
+    <diagram name="SIA-UC01" id="W7FRgQa3PwiXatQcC_d-">
+        <mxGraphModel dx="925" dy="415" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p_uc01_t" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;" value="" vertex="1">
+                    <mxGeometry height="472" width="720" x="60" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_r0" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c0_0" parent="p_uc01_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c0_1" parent="p_uc01_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC01 Lihat Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r1" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c1_0" parent="p_uc01_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c1_1" parent="p_uc01_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r2" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c2_0" parent="p_uc01_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c2_1" parent="p_uc01_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa dapat mengetahui jadwal perkuliahan pada semester aktif" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r3" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c3_0" parent="p_uc01_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c3_1" parent="p_uc01_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa membuka fungsi jadwal kuliah dan melihat daftar jadwal mata kuliah yang ditawarkan pada semester aktif beserta waktu, ruang, dan dosen pengampu" vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r4" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c4_0" parent="p_uc01_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c4_1" parent="p_uc01_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r5" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c5_0" parent="p_uc01_r5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r6" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="72" width="720" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c6_0" parent="p_uc01_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="1. Mahasiswa membuka fungsi Lihat Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="72" width="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c6_1" parent="p_uc01_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="2. Sistem menampilkan daftar jadwal perkuliahan semester aktif beserta informasi mata kuliah, hari, jam, ruang, dan dosen pengampu" vertex="1">
+                    <mxGeometry height="72" width="360" x="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r7" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c7_0" parent="p_uc01_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r8" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="720" y="368" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c8_0" parent="p_uc01_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Jadwal perkuliahan semester aktif belum tersedia (cabang dari langkah 2)" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c8_1" parent="p_uc01_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="4. Sistem menampilkan pesan bahwa data jadwal perkuliahan belum tersedia" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_r9" parent="p_uc01_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="68" width="720" y="404" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc01_c9_0" parent="p_uc01_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="68" width="360" as="geometry">
+                        <mxRectangle height="68" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_c9_1" parent="p_uc01_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika daftar jadwal perkuliahan ditampilkan; jika jadwal belum tersedia, use case selesai dengan pesan tersebut." vertex="1">
+                    <mxGeometry height="68" width="360" x="360" as="geometry">
+                        <mxRectangle height="68" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc01_k" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;" value="Keterangan tabel: use case ini berasosiasi langsung dengan aktor Mahasiswa." vertex="1">
+                    <mxGeometry height="50" width="720" x="60" y="544" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC02" id="vQO4L78F0wb2PrYlofuk">
+        <mxGraphModel dx="1968" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p_uc02_t" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="784" width="720" x="60" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_r0" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c0_0" parent="p_uc02_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c0_1" parent="p_uc02_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC02 Kelola Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r1" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c1_0" parent="p_uc02_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c1_1" parent="p_uc02_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r2" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c2_0" parent="p_uc02_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c2_1" parent="p_uc02_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Data jadwal perkuliahan semester aktif terkelola melalui fungsi pengelolaan jadwal" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r3" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c3_0" parent="p_uc02_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c3_1" parent="p_uc02_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Admin Akademik membuka fungsi pengelolaan jadwal kuliah, memilih bentuk pengelolaan, dan menyimpan perubahan jadwal perkuliahan" vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r4" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c4_0" parent="p_uc02_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c4_1" parent="p_uc02_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r5" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c5_0" parent="p_uc02_r5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r6" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="720" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c6_0" parent="p_uc02_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="1. Admin Akademik membuka fungsi Kelola Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c6_1" parent="p_uc02_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-1" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="720" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-2" parent="q8AxLSeCa4wVtGpoZYjg-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-3" parent="q8AxLSeCa4wVtGpoZYjg-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;2. Sistem menampilkan daftar jadwal perkuliahan yang ada&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r7" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="720" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c7_0" parent="p_uc02_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Admin Akademik memilih bentuk pengelolaan jadwal (tambah, ubah, atau hapus)" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c7_1" parent="p_uc02_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-4" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="38" width="720" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-5" parent="q8AxLSeCa4wVtGpoZYjg-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="38" width="360" as="geometry">
+                        <mxRectangle height="38" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-6" parent="q8AxLSeCa4wVtGpoZYjg-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;4. Sistem menampilkan formulir isian data jadwal perkuliahan sesuai pilihan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="38" width="360" x="360" as="geometry">
+                        <mxRectangle height="38" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r8" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c8_0" parent="p_uc02_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="5. Admin Akademik mengisi atau mengubah rincian data jadwal kuliah" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c8_1" parent="p_uc02_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-7" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="464" as="geometry"/>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-8" parent="q8AxLSeCa4wVtGpoZYjg-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-9" parent="q8AxLSeCa4wVtGpoZYjg-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;6. Sistem memeriksa kelengkapan data dan memastikan tidak terjadi bentrok ruangan maupun jadwal dosen&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r9" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="518" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c9_0" parent="p_uc02_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="7. Admin Akademik menyimpan perubahan data jadwal" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c9_1" parent="p_uc02_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-10" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="572" as="geometry"/>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-11" parent="q8AxLSeCa4wVtGpoZYjg-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="q8AxLSeCa4wVtGpoZYjg-12" parent="q8AxLSeCa4wVtGpoZYjg-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;8. Sistem menyimpan perubahan data jadwal perkuliahan dan menampilkan konfirmasi keberhasilan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r10" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="626" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c10_0" parent="p_uc02_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r11" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="658" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c11_0" parent="p_uc02_r11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="9. Data jadwal tidak lengkap atau terjadi bentrok ruangan/waktu (cabang dari langkah 6)" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c11_1" parent="p_uc02_r11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="10. Sistem menolak penyimpanan dan menampilkan pesan kesalahan kelengkapan data atau peringatan jadwal bentrok" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_r12" parent="p_uc02_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="72" width="720" y="712" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc02_c12_0" parent="p_uc02_r12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="72" width="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_c12_1" parent="p_uc02_r12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika data jadwal perkuliahan berhasil disimpan; jika data tidak lengkap atau bentrok, perubahan data tidak tersimpan." vertex="1">
+                    <mxGeometry height="72" width="360" x="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc02_k" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;" value="Keterangan tabel: use case ini berasosiasi langsung dengan aktor Admin Akademik." vertex="1">
+                    <mxGeometry height="50" width="720" x="60" y="850" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC03" id="18WXbEqpuzHkhKRJn3uI">
+        <mxGraphModel dx="2500" dy="1122" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p_uc03_t" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="1006" width="720" x="60" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_r0" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c0_0" parent="p_uc03_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c0_1" parent="p_uc03_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC03 Ajukan KRS" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r1" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c1_0" parent="p_uc03_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c1_1" parent="p_uc03_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r2" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c2_0" parent="p_uc03_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c2_1" parent="p_uc03_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Pengajuan kartu rencana studi mahasiswa tercatat dan siap diproses oleh Dosen Wali" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r3" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c3_0" parent="p_uc03_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c3_1" parent="p_uc03_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa memilih mata kuliah yang akan diambil pada semester aktif, memeriksa validasi, dan mengirim pengajuan KRS" vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r4" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c4_0" parent="p_uc03_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c4_1" parent="p_uc03_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r5" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c5_0" parent="p_uc03_r5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r6" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="720" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c6_0" parent="p_uc03_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="1. Mahasiswa memilih mata kuliah yang akan diambil pada formulir KRS" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c6_1" parent="p_uc03_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-1" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="720" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-2" parent="QF85Ck8ALIKs86xJgXzb-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-3" parent="QF85Ck8ALIKs86xJgXzb-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;2. Sistem menjalankan Validasi KRS (lihat Tabel skenario SIA-UC04)&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r7" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="720" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c7_0" parent="p_uc03_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Mahasiswa memeriksa ringkasan mata kuliah dan total SKS yang dipilih" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c7_1" parent="p_uc03_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-4" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="720" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-5" parent="QF85Ck8ALIKs86xJgXzb-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-6" parent="QF85Ck8ALIKs86xJgXzb-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;4. Sistem memeriksa batas maksimum SKS semester dan kelengkapan isian pengajuan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r8" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="408" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c8_0" parent="p_uc03_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="5. Mahasiswa mengirim pengajuan KRS" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c8_1" parent="p_uc03_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-7" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="462" as="geometry"/>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-8" parent="QF85Ck8ALIKs86xJgXzb-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-9" parent="QF85Ck8ALIKs86xJgXzb-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;6. Sistem menyimpan pengajuan KRS dengan status Menunggu Keputusan dan menampilkan nomor pengajuan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r9" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="516" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c9_0" parent="p_uc03_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r10" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="548" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c10_0" parent="p_uc03_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="7. Mata kuliah yang dipilih tidak valid atau kuota kelas penuh (cabang dari langkah 2)" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c10_1" parent="p_uc03_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-10" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="602" as="geometry"/>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-11" parent="QF85Ck8ALIKs86xJgXzb-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-12" parent="QF85Ck8ALIKs86xJgXzb-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;8. Sistem menampilkan pesan validasi gagal dan pengajuan KRS tidak dilanjutkan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r11" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="656" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c11_0" parent="p_uc03_r11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="9. Total SKS melebihi batas beban studi yang diizinkan (cabang dari langkah 4)" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c11_1" parent="p_uc03_r11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-13" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-14" parent="QF85Ck8ALIKs86xJgXzb-13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-15" parent="QF85Ck8ALIKs86xJgXzb-13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;10. Sistem menampilkan pesan SKS melampaui batas dan meminta mahasiswa memperbaiki pilihan mata kuliah&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r12" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="76" width="720" y="764" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c12_0" parent="p_uc03_r12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="11. Mahasiswa memilih unduh bukti pengajuan, dengan condition [mahasiswa memilih unduh] dan extension point Bukti pengajuan tersedia (extend SIA-UC05 Unduh Bukti Pengajuan KRS; lihat Tabel skenario SIA-UC05)" vertex="1">
+                    <mxGeometry height="76" width="360" as="geometry">
+                        <mxRectangle height="76" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c12_1" parent="p_uc03_r12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="76" width="360" x="360" as="geometry">
+                        <mxRectangle height="76" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-16" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="76" width="720" y="840" as="geometry"/>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-17" parent="QF85Ck8ALIKs86xJgXzb-16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="76" width="360" as="geometry">
+                        <mxRectangle height="76" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QF85Ck8ALIKs86xJgXzb-18" parent="QF85Ck8ALIKs86xJgXzb-16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;12. Sistem menampilkan bukti pengajuan KRS dengan nomor pengajuan sesuai Tabel skenario SIA-UC05&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="76" width="360" x="360" as="geometry">
+                        <mxRectangle height="76" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_r13" parent="p_uc03_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="90" width="720" y="916" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc03_c13_0" parent="p_uc03_r13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="360" as="geometry">
+                        <mxRectangle height="90" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_c13_1" parent="p_uc03_r13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika pengajuan KRS tersimpan dengan status Menunggu Keputusan; jika validasi gagal atau batas SKS terlampaui, pengajuan tidak tersimpan dan mahasiswa kembali ke formulir pemilihan mata kuliah." vertex="1">
+                    <mxGeometry height="90" width="360" x="360" as="geometry">
+                        <mxRectangle height="90" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc03_k" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;" value="Keterangan tabel: use case ini menyertakan SIA-UC04 Validasi KRS secara wajib (include) dan diperluas oleh SIA-UC05 Unduh Bukti Pengajuan KRS secara bersyarat (extend)." vertex="1">
+                    <mxGeometry height="50" width="720" x="60" y="1080" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC05" id="YPs80ERvNL95jwWcxvFE">
+        <mxGraphModel dx="1682" dy="755" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p_uc05_t" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="656" width="720" x="60" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_r0" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c0_0" parent="p_uc05_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c0_1" parent="p_uc05_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC05 Unduh Bukti Pengajuan KRS" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r1" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c1_0" parent="p_uc05_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c1_1" parent="p_uc05_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa (asosiasi khusus / extend)" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r2" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c2_0" parent="p_uc05_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c2_1" parent="p_uc05_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Bukti pengajuan KRS terunduh sebagai dokumen konfirmasi pengajuan" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r3" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c3_0" parent="p_uc05_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c3_1" parent="p_uc05_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa yang memilih unduh bukti pada konfirmasi pengajuan menerima berkas bukti pengajuan dengan nomor pengajuan. Cabang ini berlaku dengan condition [mahasiswa memilih unduh] dan extension point Bukti pengajuan tersedia pada SIA-UC03" vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r4" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c4_0" parent="p_uc05_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c4_1" parent="p_uc05_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r5" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c5_0" parent="p_uc05_r5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r6" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c6_0" parent="p_uc05_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="1. Mahasiswa memilih unduh bukti pada konfirmasi pengajuan KRS" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c6_1" parent="p_uc05_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-1" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="318" as="geometry"/>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-2" parent="Kb9Pr-U094DzbNyPmAdL-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-3" parent="Kb9Pr-U094DzbNyPmAdL-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;2. Sistem menampilkan bukti pengajuan KRS dengan nomor pengajuan dan status Menunggu Keputusan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r7" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="720" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c7_0" parent="p_uc05_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Mahasiswa mengonfirmasi pengunduhan berkas bukti KRS" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c7_1" parent="p_uc05_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-4" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="720" y="408" as="geometry"/>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-5" parent="Kb9Pr-U094DzbNyPmAdL-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="36" width="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-6" parent="Kb9Pr-U094DzbNyPmAdL-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;4. Sistem menghasilkan dan mengunduh berkas bukti pengajuan KRS&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="36" width="360" x="360" as="geometry">
+                        <mxRectangle height="36" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r8" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="444" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c8_0" parent="p_uc05_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r9" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="476" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c9_0" parent="p_uc05_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="5. Mahasiswa tidak memilih unduh bukti (cabang dari langkah 1)" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c9_1" parent="p_uc05_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-7" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-8" parent="Kb9Pr-U094DzbNyPmAdL-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Kb9Pr-U094DzbNyPmAdL-9" parent="Kb9Pr-U094DzbNyPmAdL-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;6. Sistem menutup jendela konfirmasi tanpa mengunduh berkas dan pengajuan KRS tetap tersimpan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_r10" parent="p_uc05_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="72" width="720" y="584" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc05_c10_0" parent="p_uc05_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="72" width="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_c10_1" parent="p_uc05_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika bukti pengajuan KRS berhasil diunduh; jika mahasiswa tidak memilih unduh, pengajuan tetap selesai tanpa dokumen unduhan." vertex="1">
+                    <mxGeometry height="72" width="360" x="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc05_k" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;" value="Keterangan tabel: use case perluasan (extend) dari SIA-UC03 Ajukan KRS dengan condition [mahasiswa memilih unduh] dan extension point Bukti pengajuan tersedia." vertex="1">
+                    <mxGeometry height="50" width="720" x="65" y="720" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC06" id="cC4SAJuuO8TlQQzNionp">
+        <mxGraphModel dx="1968" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p_uc06_t" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="746" width="720" x="60" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_r0" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c0_0" parent="p_uc06_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c0_1" parent="p_uc06_r0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC06 Proses Keputusan KRS" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r1" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c1_0" parent="p_uc06_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c1_1" parent="p_uc06_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Dosen Wali" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r2" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c2_0" parent="p_uc06_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c2_1" parent="p_uc06_r2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Pengajuan KRS mahasiswa bimbingan memperoleh keputusan persetujuan atau penolakan" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r3" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c3_0" parent="p_uc06_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c3_1" parent="p_uc06_r3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Dosen Wali memeriksa daftar pengajuan KRS berstatus Menunggu Keputusan, menetapkan persetujuan atau penolakan, dan sistem menyampaikan hasilnya" vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r4" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c4_0" parent="p_uc06_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c4_1" parent="p_uc06_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r5" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c5_0" parent="p_uc06_r5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r6" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c6_0" parent="p_uc06_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="1. Dosen Wali membuka daftar pengajuan KRS mahasiswa bimbingan yang berstatus Menunggu Keputusan" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c6_1" parent="p_uc06_r6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="2. Sistem menampilkan daftar pengajuan KRS tersebut" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r7" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="318" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c7_0" parent="p_uc06_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Dosen Wali memilih pengajuan KRS mahasiswa dan menetapkan persetujuan" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c7_1" parent="p_uc06_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-1" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-2" parent="jNGL03BR-y6p92jjQJsP-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-3" parent="jNGL03BR-y6p92jjQJsP-1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;4. Sistem mengubah status pengajuan KRS menjadi Disetujui dan menampilkan konfirmasi&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r8" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="426" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c8_0" parent="p_uc06_r8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r9" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="458" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c9_0" parent="p_uc06_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="5. Dosen Wali menetapkan penolakan dengan catatan revisi (cabang dari langkah 4)" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c9_1" parent="p_uc06_r9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-4" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="512" as="geometry"/>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-5" parent="jNGL03BR-y6p92jjQJsP-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-6" parent="jNGL03BR-y6p92jjQJsP-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;6. Sistem mengubah status pengajuan KRS menjadi Ditolak dan menampilkan konfirmasi penolakan beserta catatan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r10" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="720" y="566" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c10_0" parent="p_uc06_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="7. Data pengajuan KRS tidak ditemukan atau statusnya sudah berubah (cabang dari langkah 2)" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c10_1" parent="p_uc06_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-7" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="720" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-8" parent="jNGL03BR-y6p92jjQJsP-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="54" width="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="jNGL03BR-y6p92jjQJsP-9" parent="jNGL03BR-y6p92jjQJsP-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;8. Sistem menampilkan pesan bahwa pengajuan KRS tidak dapat diproses&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="54" width="360" x="360" as="geometry">
+                        <mxRectangle height="54" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_r11" parent="p_uc06_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="72" width="720" y="674" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_uc06_c11_0" parent="p_uc06_r11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="72" width="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_c11_1" parent="p_uc06_r11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika pengajuan KRS berstatus Disetujui atau Ditolak; jika pengajuan tidak dapat diproses, status pengajuan tidak berubah." vertex="1">
+                    <mxGeometry height="72" width="360" x="360" as="geometry">
+                        <mxRectangle height="72" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p_uc06_k" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;" value="Keterangan tabel: use case ini berasosiasi langsung dengan aktor Dosen Wali." vertex="1">
+                    <mxGeometry height="50" width="720" x="65" y="850" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC07" id="C9OEXxoc-wg2DZYX2NnL">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p0_t" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="450" width="720" x="60" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_r1" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c2" parent="p0_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;strokeColor=#000000;" value="&lt;b&gt;Nama Use Case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c3" parent="p0_r1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="SIA-UC07 Lihat Kalender Akademik" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r4" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c5" parent="p0_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;strokeColor=#000000;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c6" parent="p0_r4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="Civitas Akademika (berlaku untuk Mahasiswa dan Dosen)" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r7" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c8" parent="p0_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;strokeColor=#000000;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c9" parent="p0_r7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="Civitas Akademika dapat mengetahui agenda resmi institusi" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r10" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="60" width="720" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c11" parent="p0_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;strokeColor=#000000;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="60" width="360" as="geometry">
+                        <mxRectangle height="60" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c12" parent="p0_r10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="Civitas Akademika membuka fungsi kalender akademik dan melihat agenda resmi institusi, misalnya awal semester, batas KRS, dan masa ujian" vertex="1">
+                    <mxGeometry height="60" width="360" x="360" as="geometry">
+                        <mxRectangle height="60" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r13" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c14" parent="p0_r13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c15" parent="p0_r13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Respon Sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r16" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c17" parent="p0_r16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;rowspan=1;colspan=2;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="720" as="geometry">
+                        <mxRectangle height="40" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c18" parent="p0_r16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r19" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c20" parent="p0_r19" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="1. Civitas Akademika membuka fungsi Lihat Kalender Akademik" vertex="1">
+                    <mxGeometry height="40" width="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c21" parent="p0_r19" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r22" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="720" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c23" parent="p0_r22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;rowspan=1;colspan=2;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="40" width="720" as="geometry">
+                        <mxRectangle height="40" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c24" parent="p0_r22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="40" width="360" x="360" as="geometry">
+                        <mxRectangle height="40" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r25" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c26" parent="p0_r25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="3. Data kalender akademik belum tersedia (cabang dari langkah 2)" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c27" parent="p0_r25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_r28" parent="p0_t" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="60" width="720" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0_c29" parent="p0_r28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="60" width="360" as="geometry">
+                        <mxRectangle height="60" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_c30" parent="p0_r28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;spacing=5;fillColor=default;" value="Use case selesai jika daftar agenda kalender akademik ditampilkan; jika data kalender belum tersedia, use case selesai dengan pesan tersebut." vertex="1">
+                    <mxGeometry height="60" width="360" x="360" as="geometry">
+                        <mxRectangle height="60" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p0_ket" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;fontSize=12;" value="Keterangan tabel: Ditulis satu kali atas nama aktor umum Civitas Akademika sesuai generalization aktor; Mahasiswa dan Dosen mewarisinya, sehingga tidak ada tabel ganda. Use case ini tidak memiliki include, extend, maupun collaboration." vertex="1">
+                    <mxGeometry height="50" width="720" x="60" y="550" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC08" id="xWtHR5TgRlzErWacyNcz">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-1" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;" value="" vertex="1">
+                    <mxGeometry height="908" width="720" x="460" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-2" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-3" parent="v-4uxPqzLkwIvjf6NTI5-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-4" parent="v-4uxPqzLkwIvjf6NTI5-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC08 Input Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-5" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-6" parent="v-4uxPqzLkwIvjf6NTI5-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-7" parent="v-4uxPqzLkwIvjf6NTI5-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Dosen" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-8" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-9" parent="v-4uxPqzLkwIvjf6NTI5-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-10" parent="v-4uxPqzLkwIvjf6NTI5-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Nilai mahasiswa pada mata kuliah yang diampu tersimpan di sistem" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-11" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-12" parent="v-4uxPqzLkwIvjf6NTI5-11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-13" parent="v-4uxPqzLkwIvjf6NTI5-11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Dosen pengampu memilih mata kuliah, mengisi nilai setiap mahasiswa peserta, dan mengirim nilai. Nilai yang tersimpan belum terpublikasi. Prasyarat: dosen adalah pengampu mata kuliah yang dipilih" vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-14" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-15" parent="v-4uxPqzLkwIvjf6NTI5-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-16" parent="v-4uxPqzLkwIvjf6NTI5-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-17" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-18" parent="v-4uxPqzLkwIvjf6NTI5-17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-19" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-20" parent="v-4uxPqzLkwIvjf6NTI5-19" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="1. Dosen membuka fungsi Input Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-21" parent="v-4uxPqzLkwIvjf6NTI5-19" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-22" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="32" width="720" y="296" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-23" parent="v-4uxPqzLkwIvjf6NTI5-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-24" parent="v-4uxPqzLkwIvjf6NTI5-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;2. Sistem menampilkan daftar mata kuliah&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-25" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="328" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-26" parent="v-4uxPqzLkwIvjf6NTI5-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Dosen memilih mata kuliah yang akan diinput nilainya" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-27" parent="v-4uxPqzLkwIvjf6NTI5-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-28" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-29" parent="v-4uxPqzLkwIvjf6NTI5-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-30" parent="v-4uxPqzLkwIvjf6NTI5-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;4. Sistem memeriksa dosen adalah pengampu mata kuliah tersebut dan menampilkan daftar mahasiswa peserta beserta kolom nilai&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-31" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-32" parent="v-4uxPqzLkwIvjf6NTI5-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="5. Dosen mengisi nilai setiap mahasiswa peserta" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-33" parent="v-4uxPqzLkwIvjf6NTI5-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-34" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-35" parent="v-4uxPqzLkwIvjf6NTI5-34" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-36" parent="v-4uxPqzLkwIvjf6NTI5-34" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;6. Sistem memeriksa setiap nilai berada dalam rentang yang sah&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-37" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="30" width="720" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-38" parent="v-4uxPqzLkwIvjf6NTI5-37" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="7. Dosen mengirim nilai" vertex="1">
+                    <mxGeometry height="30" width="360" as="geometry">
+                        <mxRectangle height="30" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-39" parent="v-4uxPqzLkwIvjf6NTI5-37" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="30" width="360" x="360" as="geometry">
+                        <mxRectangle height="30" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-40" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="540" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-41" parent="v-4uxPqzLkwIvjf6NTI5-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-42" parent="v-4uxPqzLkwIvjf6NTI5-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;8. Sistem menyimpan nilai dengan status Belum Dipublikasikan dan menampilkan konfirmasi&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-43" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-44" parent="v-4uxPqzLkwIvjf6NTI5-43" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-45" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="622" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-46" parent="v-4uxPqzLkwIvjf6NTI5-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="9. Dosen bukan pengampu mata kuliah yang dipilih (cabang dari langkah 4)" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-47" parent="v-4uxPqzLkwIvjf6NTI5-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-48" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="672" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-49" parent="v-4uxPqzLkwIvjf6NTI5-48" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-50" parent="v-4uxPqzLkwIvjf6NTI5-48" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;10. Sistem menolak akses dan menampilkan pesan hanya dosen pengampu yang dapat menginput nilai&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-51" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="722" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-52" parent="v-4uxPqzLkwIvjf6NTI5-51" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="11. Ada nilai di luar rentang yang sah (cabang dari langkah 6)" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-53" parent="v-4uxPqzLkwIvjf6NTI5-51" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-54" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="772" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-55" parent="v-4uxPqzLkwIvjf6NTI5-54" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-56" parent="v-4uxPqzLkwIvjf6NTI5-54" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;12. Sistem menolak penyimpanan, menandai nilai yang tidak sah, dan meminta dosen memperbaiki nilai&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-57" parent="v-4uxPqzLkwIvjf6NTI5-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="86" width="720" y="822" as="geometry"/>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-58" parent="v-4uxPqzLkwIvjf6NTI5-57" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="86" width="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-59" parent="v-4uxPqzLkwIvjf6NTI5-57" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika nilai tersimpan dengan status Belum Dipublikasikan; jika dosen bukan pengampu atau ada nilai tidak sah, tidak ada nilai yang tersimpan." vertex="1">
+                    <mxGeometry height="86" width="360" x="360" as="geometry">
+                        <mxRectangle height="86" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="v-4uxPqzLkwIvjf6NTI5-60" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Times New Roman;" value="Keterangan tabel: use case ini direalisasikan oleh collaboration SIA-CO01. Collaboration tersebut tidak mempunyai langkah kegiatan pada tabel ini." vertex="1">
+                    <mxGeometry height="50" width="720" x="460" y="1310" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="SIA-UC09" id="lNUq4y6wfIY6yPLE4IHT">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-1" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;align=left;fontFamily=Times New Roman;spacing=5;" value="" vertex="1">
+                    <mxGeometry height="656" width="720" x="1120" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-2" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-3" parent="bkOAqHjzVEw7rRNHRTXD-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-4" parent="bkOAqHjzVEw7rRNHRTXD-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="SIA-UC09 Lihat KHS" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-5" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-6" parent="bkOAqHjzVEw7rRNHRTXD-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-7" parent="bkOAqHjzVEw7rRNHRTXD-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-8" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-9" parent="bkOAqHjzVEw7rRNHRTXD-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Tujuan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-10" parent="bkOAqHjzVEw7rRNHRTXD-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa dapat melihat hasil studi pada semester yang nilainya sudah dipublikasikan" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-11" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="46" width="720" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-12" parent="bkOAqHjzVEw7rRNHRTXD-11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="46" width="360" as="geometry">
+                        <mxRectangle height="46" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-13" parent="bkOAqHjzVEw7rRNHRTXD-11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Mahasiswa membuka fungsi KHS, memilih semester, dan melihat KHS yang hanya memuat nilai yang sudah dipublikasikan" vertex="1">
+                    <mxGeometry height="46" width="360" x="360" as="geometry">
+                        <mxRectangle height="46" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-14" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-15" parent="bkOAqHjzVEw7rRNHRTXD-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Kegiatan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-16" parent="bkOAqHjzVEw7rRNHRTXD-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#d79b00;fillColor=#ffe6cc;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-17" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-18" parent="bkOAqHjzVEw7rRNHRTXD-17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-19" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-20" parent="bkOAqHjzVEw7rRNHRTXD-19" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="1. Mahasiswa membuka fungsi Lihat KHS" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-21" parent="bkOAqHjzVEw7rRNHRTXD-19" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-22" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="32" width="720" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-23" parent="bkOAqHjzVEw7rRNHRTXD-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="32" width="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-24" parent="bkOAqHjzVEw7rRNHRTXD-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;2. Sistem menampilkan daftar semester&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="32" width="360" x="360" as="geometry">
+                        <mxRectangle height="32" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-25" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="30" width="720" y="288" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-26" parent="bkOAqHjzVEw7rRNHRTXD-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="3. Mahasiswa memilih semester" vertex="1">
+                    <mxGeometry height="30" width="360" as="geometry">
+                        <mxRectangle height="30" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-27" parent="bkOAqHjzVEw7rRNHRTXD-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="30" width="360" x="360" as="geometry">
+                        <mxRectangle height="30" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-28" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="318" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-29" parent="bkOAqHjzVEw7rRNHRTXD-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-30" parent="bkOAqHjzVEw7rRNHRTXD-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;4. Sistem menampilkan KHS semester terpilih yang hanya memuat nilai yang sudah dipublikasikan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-31" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="32" width="720" y="368" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-32" parent="bkOAqHjzVEw7rRNHRTXD-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="32" width="720" as="geometry">
+                        <mxRectangle height="32" width="720" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-33" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="720" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-34" parent="bkOAqHjzVEw7rRNHRTXD-33" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="5. Semester yang dipilih belum memiliki nilai yang dipublikasikan (cabang dari langkah 4)" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-35" parent="bkOAqHjzVEw7rRNHRTXD-33" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-36" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="38" width="720" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-37" parent="bkOAqHjzVEw7rRNHRTXD-36" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="38" width="360" as="geometry">
+                        <mxRectangle height="38" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-38" parent="bkOAqHjzVEw7rRNHRTXD-36" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;6. Sistem menampilkan pesan KHS belum tersedia&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="38" width="360" x="360" as="geometry">
+                        <mxRectangle height="38" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-39" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="48" width="720" y="488" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-40" parent="bkOAqHjzVEw7rRNHRTXD-39" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="7. Sebagian nilai pada semester yang dipilih belum dipublikasikan (cabang dari langkah 4)" vertex="1">
+                    <mxGeometry height="48" width="360" as="geometry">
+                        <mxRectangle height="48" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-41" parent="bkOAqHjzVEw7rRNHRTXD-39" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="" vertex="1">
+                    <mxGeometry height="48" width="360" x="360" as="geometry">
+                        <mxRectangle height="48" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-42" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="720" y="536" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-43" parent="bkOAqHjzVEw7rRNHRTXD-42" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" vertex="1">
+                    <mxGeometry height="50" width="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-44" parent="bkOAqHjzVEw7rRNHRTXD-42" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;8. Sistem menampilkan KHS hanya dengan nilai yang sudah dipublikasikan tanpa nilai yang belum dipublikasikan&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="360" x="360" as="geometry">
+                        <mxRectangle height="50" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-45" parent="bkOAqHjzVEw7rRNHRTXD-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontFamily=Times New Roman;align=left;spacing=5;swimlaneFillColor=default;" value="" vertex="1">
+                    <mxGeometry height="70" width="720" y="586" as="geometry"/>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-46" parent="bkOAqHjzVEw7rRNHRTXD-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="&lt;b&gt;Skenario Akhir&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="70" width="360" as="geometry">
+                        <mxRectangle height="70" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-47" parent="bkOAqHjzVEw7rRNHRTXD-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;fontFamily=Times New Roman;align=left;verticalAlign=top;spacing=5;strokeColor=#000000;fillColor=default;" value="Use case selesai jika KHS yang hanya memuat nilai terpublikasi ditampilkan; jika belum ada nilai terpublikasi pada semester yang dipilih, use case selesai dengan pesan KHS belum tersedia." vertex="1">
+                    <mxGeometry height="70" width="360" x="360" as="geometry">
+                        <mxRectangle height="70" width="360" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="bkOAqHjzVEw7rRNHRTXD-48" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Keterangan tabel: use case ini direalisasikan oleh collaboration SIA-CO02. Collaboration tersebut tidak mempunyai langkah kegiatan pada tabel ini.&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="560" x="1120" y="1670" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
